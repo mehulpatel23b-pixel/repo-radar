@@ -4,30 +4,30 @@ Fastest-growing new repositories on GitHub (all languages, created in the last 7
 
 | # | Repo | ⭐ Stars | 📈 Stars/day | Lang | Description |
 |---|------|---------|--------------|------|-------------|
-| 1 | [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) | 23,884 | 8345.7 | Python | Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 |
-| 2 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 2,938 | 1406.6 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ru |
-| 3 | [os6/nospeaker](https://github.com/os6/nospeaker) | 1,142 | 954.8 | Swift | make your macbook's trackpad talk using its haptic motor |
-| 4 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,763 | 676.1 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
-| 5 | [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | 1,553 | 657.8 | Rust | Progress notes for running Xbox Series X\|S builds on PC (TomBox + rage9) |
-| 6 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 2,272 | 530.5 | Python | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipp |
-| 7 | [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1,431 | 483.2 | Python | Static recompilation research for Xbox Series X\|S software on x64 Windows, with |
-| 8 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 1,409 | 430.8 | Objective-C++ | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) |
-| 9 | [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) | 788 | 255.5 | Lean | Independent Comparator setup for the Lean formalization of the Riemann Hypothesi |
-| 10 | [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 1,337 | 219.3 | Rust | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task mana |
-| 11 | [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | 489 | 202.7 | TypeScript | Open-source, local-first AI agent team for your desktop: multi-agent group chats |
-| 12 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 611 | 197.5 | HTML | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works  |
-| 13 | [realdody/americas-recomp](https://github.com/realdody/americas-recomp) | 576 | 188.7 | - |  |
-| 14 | [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | 493 | 187.5 | Python | Distill a good Claude Code / Codex session into a skill an open-weight model can |
-| 15 | [ItsNotRexed/Hookshot](https://github.com/ItsNotRexed/Hookshot) | 515 | 179.9 | C++ | Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake |
-| 16 | [CocoSgt/riemann-hypothesis-lean](https://github.com/CocoSgt/riemann-hypothesis-lean) | 540 | 175.6 | Lean | Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). Al |
-| 17 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 760 | 169.2 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cu |
-| 18 | [MSNightmare/FastUnlock](https://github.com/MSNightmare/FastUnlock) | 698 | 167.2 | - | FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability |
-| 19 | [ivall/xcl](https://github.com/ivall/xcl) | 479 | 167.2 | Rust | Xbox Series compatibility layer for Windows - runs console game code natively, r |
-| 20 | [nataphong-lab/Open-Source-Face-Recognition-Ultimate](https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate) | 685 | 161.0 | Python | Face Recognition, Face Liveness Detection, Face Anti-Spoofing, Face Detection, F |
-| 21 | [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | 534 | 144.5 | Python | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI,  |
-| 22 | [duwqijlk/google-trial-tool](https://github.com/duwqijlk/google-trial-tool) | 444 | 104.8 | JavaScript |  |
-| 23 | [0xkaka/homeport](https://github.com/0xkaka/homeport) | 630 | 97.5 | HTML |  |
-| 24 | [replit/datacat](https://github.com/replit/datacat) | 589 | 89.5 | TypeScript | Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores  |
-| 25 | [nkjDSLcvanv/antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 465 | 73.3 | JavaScript | Google Antigravity 桌面端增强插件：Codex 昼夜双主题、原生设置页与一键热更新、1,900+ 中文汉化、四态状态灯与实时用量监控（含旁路提 |
+| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10,594 | 2227.6 | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X a |
+| 2 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 3,958 | 790.1 | Swift | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
+| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,107 | 778.0 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and |
+| 4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,053 | 765.1 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20 |
+| 5 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,072 | 750.3 | Python | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch M |
+| 6 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 1,972 | 636.8 | C# | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe |
+| 7 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 1,934 | 622.4 | Python | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o |
+| 8 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1,828 | 589.2 | Haskell | Free open-source keyboard remapping software for Windows with custom layouts, pr |
+| 9 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 1,805 | 584.5 | C++ | Fast, free Windows image viewer with photo browsing, editing, folder management, |
+| 10 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,398 | 567.6 | Rust | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run |
+| 11 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | 1,738 | 561.7 | C++ | Free open-source KVM software to share one keyboard and mouse across multiple Wi |
+| 12 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | 1,734 | 559.7 | C++ | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency |
+| 13 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 1,623 | 522.9 | C# | Free open-source Git GUI client for Windows with visual commit history, branch m |
+| 14 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | 1,515 | 490.8 | C++ | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p |
+| 15 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | 1,504 | 484.3 | C# | Free open-source Windows laptop fan control software with custom cooling profile |
+| 16 | [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | 1,410 | 456.3 | C# | Free open-source Windows media player with VLC playback, video streaming, subtit |
+| 17 | [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | 1,402 | 451.3 | C# | Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperat |
+| 18 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | 1,397 | 450.5 | C++ | Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acce |
+| 19 | [sol1560/Captae](https://github.com/sol1560/Captae) | 1,500 | 374.0 | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser  |
+| 20 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 1,194 | 296.3 | Rust | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. C |
+| 21 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | 1,808 | 285.2 | Rust | Native PC port layer for an Xbox Series X\|S title: the game's x64 code runs on  |
+| 22 | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) | 1,213 | 277.5 | Rust | cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wi |
+| 23 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | 1,054 | 274.1 | Rust | VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, S |
+| 24 | [lsernau/grh-lean](https://github.com/lsernau/grh-lean) | 1,224 | 251.0 | Lean | A short Lean 4 proof of the Generalized Riemann Hypothesis |
+| 25 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 1,051 | 161.1 | TypeScript | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 |
 
 _Generated by [Repo Radar](https://github.com/mehulpatel23b-pixel/repo-radar)._
