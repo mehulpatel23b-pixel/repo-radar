@@ -4,30 +4,30 @@ Fastest-growing new repositories on GitHub (all languages, created in the last 7
 
 | # | Repo | ⭐ Stars | 📈 Stars/day | Lang | Description |
 |---|------|---------|--------------|------|-------------|
-| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10,594 | 2227.6 | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X a |
-| 2 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 3,958 | 790.1 | Swift | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
-| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,107 | 778.0 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and |
-| 4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,053 | 765.1 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20 |
-| 5 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,072 | 750.3 | Python | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch M |
-| 6 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 1,972 | 636.8 | C# | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe |
-| 7 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 1,934 | 622.4 | Python | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o |
-| 8 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1,828 | 589.2 | Haskell | Free open-source keyboard remapping software for Windows with custom layouts, pr |
-| 9 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 1,805 | 584.5 | C++ | Fast, free Windows image viewer with photo browsing, editing, folder management, |
-| 10 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,398 | 567.6 | Rust | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run |
-| 11 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | 1,738 | 561.7 | C++ | Free open-source KVM software to share one keyboard and mouse across multiple Wi |
-| 12 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | 1,734 | 559.7 | C++ | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency |
-| 13 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 1,623 | 522.9 | C# | Free open-source Git GUI client for Windows with visual commit history, branch m |
-| 14 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | 1,515 | 490.8 | C++ | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p |
-| 15 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | 1,504 | 484.3 | C# | Free open-source Windows laptop fan control software with custom cooling profile |
-| 16 | [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | 1,410 | 456.3 | C# | Free open-source Windows media player with VLC playback, video streaming, subtit |
-| 17 | [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | 1,402 | 451.3 | C# | Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperat |
-| 18 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | 1,397 | 450.5 | C++ | Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acce |
-| 19 | [sol1560/Captae](https://github.com/sol1560/Captae) | 1,500 | 374.0 | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser  |
-| 20 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 1,194 | 296.3 | Rust | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. C |
-| 21 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | 1,808 | 285.2 | Rust | Native PC port layer for an Xbox Series X\|S title: the game's x64 code runs on  |
-| 22 | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) | 1,213 | 277.5 | Rust | cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wi |
-| 23 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | 1,054 | 274.1 | Rust | VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, S |
-| 24 | [lsernau/grh-lean](https://github.com/lsernau/grh-lean) | 1,224 | 251.0 | Lean | A short Lean 4 proof of the Generalized Riemann Hypothesis |
-| 25 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 1,051 | 161.1 | TypeScript | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | 8,588 | 3768.3 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
+| 2 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 12,469 | 2500.1 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 2,072 | 1357.1 | JavaScript | Game-Anything: Play Games. Learn Anything |
+| 4 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 4,925 | 914.6 | C++ | Run macOS applications on your Windows desktop, with a background runtime and in |
+| 5 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | 851 | 520.6 | PowerShell | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
+| 6 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1,584 | 510.0 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
+| 7 | [openai/mcpfs](https://github.com/openai/mcpfs) | 2,902 | 501.1 | Rust | MCP Filesystem Tools |
+| 8 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | 1,174 | 472.6 | C++ |  |
+| 9 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | 1,226 | 405.3 | Lean | Open collection of machine-checked mathematical and computer science formalizati |
+| 10 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 1,387 | 374.1 | JavaScript | An Agent Skill for making pixel art games and animations |
+| 11 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,797 | 368.7 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us |
+| 12 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | 1,170 | 263.0 | - |  |
+| 13 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | 1,074 | 261.1 | Python | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
+| 14 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 615 | 256.7 | TypeScript | 小电视空降助手（Re 复活版？） |
+| 15 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | 844 | 246.5 | Rust | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
+| 16 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 766 | 233.2 | Python | 📚 《从零开始设计智能体》 |
+| 17 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | 597 | 222.9 | TypeScript | Fast terminal apps in TypeScript, compiled to native |
+| 18 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1,286 | 217.1 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English  |
+| 19 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,349 | 215.7 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
+| 20 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | 816 | 191.4 | Python | Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in  |
+| 21 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 601 | 153.0 | Rust | Blender MCP, in Rust. 20x faster tool calls. |
+| 22 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | 643 | 136.6 | Rust | The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour |
+| 23 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | 673 | 134.8 | Rust | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. |
+| 24 | [huladabang/luci-theme-maofan](https://github.com/huladabang/luci-theme-maofan) | 628 | 121.3 | JavaScript | MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘 |
+| 25 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 544 | 85.8 | Jupyter Notebook | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
 
 _Generated by [Repo Radar](https://github.com/mehulpatel23b-pixel/repo-radar)._
