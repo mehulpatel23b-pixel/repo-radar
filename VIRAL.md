@@ -4,30 +4,30 @@ Fastest-growing new repositories on GitHub (all languages, created in the last 7
 
 | # | Repo | ⭐ Stars | 📈 Stars/day | Lang | Description |
 |---|------|---------|--------------|------|-------------|
-| 1 | [larpcity/larp](https://github.com/larpcity/larp) | 8,588 | 3768.3 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
-| 2 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 12,469 | 2500.1 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 2,072 | 1357.1 | JavaScript | Game-Anything: Play Games. Learn Anything |
-| 4 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 4,925 | 914.6 | C++ | Run macOS applications on your Windows desktop, with a background runtime and in |
-| 5 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | 851 | 520.6 | PowerShell | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
-| 6 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1,584 | 510.0 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
-| 7 | [openai/mcpfs](https://github.com/openai/mcpfs) | 2,902 | 501.1 | Rust | MCP Filesystem Tools |
-| 8 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | 1,174 | 472.6 | C++ |  |
-| 9 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | 1,226 | 405.3 | Lean | Open collection of machine-checked mathematical and computer science formalizati |
-| 10 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 1,387 | 374.1 | JavaScript | An Agent Skill for making pixel art games and animations |
-| 11 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,797 | 368.7 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us |
-| 12 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | 1,170 | 263.0 | - |  |
-| 13 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | 1,074 | 261.1 | Python | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
-| 14 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 615 | 256.7 | TypeScript | 小电视空降助手（Re 复活版？） |
-| 15 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | 844 | 246.5 | Rust | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
-| 16 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 766 | 233.2 | Python | 📚 《从零开始设计智能体》 |
-| 17 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | 597 | 222.9 | TypeScript | Fast terminal apps in TypeScript, compiled to native |
-| 18 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1,286 | 217.1 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English  |
-| 19 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,349 | 215.7 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
-| 20 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | 816 | 191.4 | Python | Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in  |
-| 21 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 601 | 153.0 | Rust | Blender MCP, in Rust. 20x faster tool calls. |
-| 22 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | 643 | 136.6 | Rust | The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour |
-| 23 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | 673 | 134.8 | Rust | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. |
-| 24 | [huladabang/luci-theme-maofan](https://github.com/huladabang/luci-theme-maofan) | 628 | 121.3 | JavaScript | MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘 |
-| 25 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 544 | 85.8 | Jupyter Notebook | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | 12,964 | 2375.3 | C++ | Open an app. You're in iOS. |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,635 | 1539.4 | Python | Your own uncensored AI on your computer or phone. One command checks your device |
+| 3 | [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) | 1,285 | 1285.0 | TypeScript | Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signa |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3,886 | 765.6 | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu |
+| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 4,584 | 700.8 | Python | Curated list of awesome Claude trading resources. |
+| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2,848 | 654.0 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models &  |
+| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,411 | 632.4 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th |
+| 8 | [anomalyco/blood](https://github.com/anomalyco/blood) | 1,850 | 630.5 | - | A safe systems programming language with zero unsafe, typed effects, value seman |
+| 9 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,305 | 602.8 | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| 10 | [anshpay/simbox](https://github.com/anshpay/simbox) | 3,343 | 514.2 | Python | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/ |
+| 11 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | 3,254 | 508.1 | - |  |
+| 12 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 1,671 | 505.5 | C++ | Explore 630 animation styles and 15 longer films. Find a look, study a shot and  |
+| 13 | [anomalyco/tear](https://github.com/anomalyco/tear) | 1,796 | 420.9 | TypeScript | Deterministic simulation and model-based testing. Verify your code. |
+| 14 | [huami1314/Facet](https://github.com/huami1314/Facet) | 885 | 352.6 | Swift | iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R |
+| 15 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | 1,064 | 343.5 | Python | Two paths in one repo: learn quant trading from zero, or trade now with a team o |
+| 16 | [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) | 899 | 295.7 | Kotlin | LSPosed (API 102) Device Region & Environment Guard Module for Android |
+| 17 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | 1,629 | 290.5 | Jupyter Notebook | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN |
+| 18 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | 774 | 273.2 | Python | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C |
+| 19 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | 1,337 | 263.7 | - | Open Factory Spec is an open, declarative specification for building software fa |
+| 20 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 1,565 | 239.6 | Rust | Spends your leftover AI tokens while you sleep, turning the ideas in your notes  |
+| 21 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | 1,168 | 220.1 | Python | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native R |
+| 22 | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | 1,079 | 162.3 | Python | Calibrated paper acceptance probability & positioning for top AI conferences (IC |
+| 23 | [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) | 868 | 162.3 | Python | 把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班 |
+| 24 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | 794 | 157.8 | Python | One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or dra |
+| 25 | [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) | 803 | 130.8 | Python | 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, N |
 
 _Generated by [Repo Radar](https://github.com/mehulpatel23b-pixel/repo-radar)._
