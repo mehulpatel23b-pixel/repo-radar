@@ -4,30 +4,30 @@ Fastest-growing new repositories on GitHub (all languages, created in the last 7
 
 | # | Repo | ⭐ Stars | 📈 Stars/day | Lang | Description |
 |---|------|---------|--------------|------|-------------|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | 12,964 | 2375.3 | C++ | Open an app. You're in iOS. |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,635 | 1539.4 | Python | Your own uncensored AI on your computer or phone. One command checks your device |
-| 3 | [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) | 1,285 | 1285.0 | TypeScript | Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signa |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3,886 | 765.6 | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu |
-| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 4,584 | 700.8 | Python | Curated list of awesome Claude trading resources. |
-| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2,848 | 654.0 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models &  |
-| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,411 | 632.4 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th |
-| 8 | [anomalyco/blood](https://github.com/anomalyco/blood) | 1,850 | 630.5 | - | A safe systems programming language with zero unsafe, typed effects, value seman |
-| 9 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,305 | 602.8 | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 10 | [anshpay/simbox](https://github.com/anshpay/simbox) | 3,343 | 514.2 | Python | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/ |
-| 11 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | 3,254 | 508.1 | - |  |
-| 12 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 1,671 | 505.5 | C++ | Explore 630 animation styles and 15 longer films. Find a look, study a shot and  |
-| 13 | [anomalyco/tear](https://github.com/anomalyco/tear) | 1,796 | 420.9 | TypeScript | Deterministic simulation and model-based testing. Verify your code. |
-| 14 | [huami1314/Facet](https://github.com/huami1314/Facet) | 885 | 352.6 | Swift | iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R |
-| 15 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | 1,064 | 343.5 | Python | Two paths in one repo: learn quant trading from zero, or trade now with a team o |
-| 16 | [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) | 899 | 295.7 | Kotlin | LSPosed (API 102) Device Region & Environment Guard Module for Android |
-| 17 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | 1,629 | 290.5 | Jupyter Notebook | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN |
-| 18 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | 774 | 273.2 | Python | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C |
-| 19 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | 1,337 | 263.7 | - | Open Factory Spec is an open, declarative specification for building software fa |
-| 20 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 1,565 | 239.6 | Rust | Spends your leftover AI tokens while you sleep, turning the ideas in your notes  |
-| 21 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | 1,168 | 220.1 | Python | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native R |
-| 22 | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | 1,079 | 162.3 | Python | Calibrated paper acceptance probability & positioning for top AI conferences (IC |
-| 23 | [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) | 868 | 162.3 | Python | 把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班 |
-| 24 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | 794 | 157.8 | Python | One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or dra |
-| 25 | [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) | 803 | 130.8 | Python | 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, N |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 18,032 | 8946.3 | - | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | 28,190 | 7151.4 | Rust |  |
+| 3 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 37,730 | 5741.0 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 8,754 | 2081.7 | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
+| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | 5,954 | 1008.9 | JavaScript | Open-source 3D character editor for body and face sculpting, strand-based hair g |
+| 6 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,664 | 986.0 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no depen |
+| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,485 | 878.9 | TypeScript | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, |
+| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | 1,877 | 871.9 | Python | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
+| 9 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,793 | 777.1 | Rust | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & ma |
+| 10 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | 1,180 | 652.5 | HTML | Open-source TradingView alternative in one native binary, written in Anthropic's |
+| 11 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | 1,906 | 503.1 | Python | Anime AI image & video generator: create anime characters, chat with them and ge |
+| 12 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | 1,447 | 499.1 | - | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
+| 13 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 2,460 | 493.0 | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 14 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | 2,202 | 470.3 | Python | Search Anna’s Archive and other book and paper catalogs offline. Retrieve indivi |
+| 15 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 2,235 | 448.6 | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad |
+| 16 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | 1,480 | 385.8 | PowerShell | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
+| 17 | [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) | 1,439 | 377.7 | Python | Uncensored AI futa & manhwa character generator: trans and futa-style adult char |
+| 18 | [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) | 1,438 | 377.0 | Python | AI waifu generator: create an anime girlfriend (or husbando) who chats, remember |
+| 19 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | 1,791 | 355.7 | Python | Film a place on your phone, get it back in Blender at real size. An agent skill  |
+| 20 | [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) | 1,833 | 311.7 | - | Uncensored AI image & video generator for adults (18+). Design a realistic or an |
+| 21 | [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) | 1,784 | 302.7 | - | AI girlfriend photo & video generator: create your own AI girlfriend or boyfrien |
+| 22 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | 1,257 | 286.4 | Go | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
+| 23 | [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) | 1,210 | 230.3 | Swift | 【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS A |
+| 24 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | 1,039 | 222.7 | Python | PaperDraw is a harness for drawing the figures and tables of research papers, op |
+| 25 | [MURAD135/AgeBloom](https://github.com/MURAD135/AgeBloom) | 955 | 159.2 | HTML | A multilingual age calculator with a live counter, birthday countdown and four c |
 
 _Generated by [Repo Radar](https://github.com/mehulpatel23b-pixel/repo-radar)._
