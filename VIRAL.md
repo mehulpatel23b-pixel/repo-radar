@@ -4,30 +4,30 @@ Fastest-growing new repositories on GitHub (all languages, created in the last 7
 
 | # | Repo | ⭐ Stars | 📈 Stars/day | Lang | Description |
 |---|------|---------|--------------|------|-------------|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 18,032 | 8946.3 | - | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
-| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | 28,190 | 7151.4 | Rust |  |
-| 3 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 37,730 | 5741.0 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
-| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 8,754 | 2081.7 | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
-| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | 5,954 | 1008.9 | JavaScript | Open-source 3D character editor for body and face sculpting, strand-based hair g |
-| 6 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,664 | 986.0 | Python | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no depen |
-| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,485 | 878.9 | TypeScript | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, |
-| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | 1,877 | 871.9 | Python | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
-| 9 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,793 | 777.1 | Rust | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & ma |
-| 10 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | 1,180 | 652.5 | HTML | Open-source TradingView alternative in one native binary, written in Anthropic's |
-| 11 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | 1,906 | 503.1 | Python | Anime AI image & video generator: create anime characters, chat with them and ge |
-| 12 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | 1,447 | 499.1 | - | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
-| 13 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 2,460 | 493.0 | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 14 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | 2,202 | 470.3 | Python | Search Anna’s Archive and other book and paper catalogs offline. Retrieve indivi |
-| 15 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 2,235 | 448.6 | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad |
-| 16 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | 1,480 | 385.8 | PowerShell | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
-| 17 | [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) | 1,439 | 377.7 | Python | Uncensored AI futa & manhwa character generator: trans and futa-style adult char |
-| 18 | [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) | 1,438 | 377.0 | Python | AI waifu generator: create an anime girlfriend (or husbando) who chats, remember |
-| 19 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | 1,791 | 355.7 | Python | Film a place on your phone, get it back in Blender at real size. An agent skill  |
-| 20 | [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) | 1,833 | 311.7 | - | Uncensored AI image & video generator for adults (18+). Design a realistic or an |
-| 21 | [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) | 1,784 | 302.7 | - | AI girlfriend photo & video generator: create your own AI girlfriend or boyfrien |
-| 22 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | 1,257 | 286.4 | Go | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
-| 23 | [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) | 1,210 | 230.3 | Swift | 【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS A |
-| 24 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | 1,039 | 222.7 | Python | PaperDraw is a harness for drawing the figures and tables of research papers, op |
-| 25 | [MURAD135/AgeBloom](https://github.com/MURAD135/AgeBloom) | 955 | 159.2 | HTML | A multilingual age calculator with a live counter, birthday countdown and four c |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | 10,147 | 2749.2 | Rust | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 5,362 | 1984.7 | C | A code-first film studio written in Blood |
+| 3 | [yetone/alma](https://github.com/yetone/alma) | 7,570 | 1836.8 | Go | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 3,946 | 1469.2 | JavaScript | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P |
+| 5 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 2,613 | 1405.0 | - |  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v |
+| 6 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | 3,287 | 771.9 | - | Compare AI image and video generators by quality, consistency and cost per resul |
+| 7 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 1,646 | 725.8 | HTML | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 1,855 | 626.6 | C++ | FTLC is a C and C++ compiler |
+| 9 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 1,592 | 616.0 | C++ | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a |
+| 10 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 1,958 | 465.7 | JavaScript | Explore nine mini apps for life in Canada, with English and Russian guides to tr |
+| 11 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | 1,425 | 406.3 | Swift | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow |
+| 12 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 2,190 | 402.8 | JavaScript | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| 13 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | 1,046 | 397.4 | Objective-C |  |
+| 14 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | 804 | 325.9 | TypeScript | An anime character built from code in Clay Engine |
+| 15 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | 1,109 | 312.5 | Python | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
+| 16 | [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) | 1,436 | 280.4 | Python | 680 exercises in 3D on a male and a female body, with players for the web, iPhon |
+| 17 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | 1,252 | 273.7 | Python | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
+| 18 | [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | 835 | 209.6 | JavaScript | The open standard for AI factories, running on the AI plans you already pay for. |
+| 19 | [imetn/homelab-os](https://github.com/imetn/homelab-os) | 1,102 | 207.8 | Go | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways |
+| 20 | [geliatikah/robrun](https://github.com/geliatikah/robrun) | 991 | 203.8 | CSS | Powerful, free utility designed for enhancing your experience across popular tit |
+| 21 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | 946 | 201.3 | Python | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 10 |
+| 22 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | 1,247 | 188.4 | Python | ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 |
+| 23 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | 1,023 | 180.8 | Rust | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon  |
+| 24 | [gwevans/skills](https://github.com/gwevans/skills) | 833 | 147.1 | - | Skills for coding agents |
+| 25 | [ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse) | 808 | 128.5 | - | 🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与 |
 
 _Generated by [Repo Radar](https://github.com/mehulpatel23b-pixel/repo-radar)._
